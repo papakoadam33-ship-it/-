@@ -1,6 +1,5 @@
---- ΠΡΟΓΝΩΣΤΙΚΑ 03/12/2026 04:20 ---
+--- ΠΡΟΓΝΩΣΤΙΚΑ 04/12/2026 06:44 ---
 ΛΙΓΚΑ|ΑΓΩΝΑΣ|ΗΜΕΡ_ΩΡΑ|ΠΡΟΒΛΕΨΗ|ΠΟΣΟΣΤΟ|ΚΑΛΥΨΗ
-Premier League|Tottenham Hotspur FC - Fulham FC|03/12 23:00|Under 2.5|80|No GG (80%)
 Premier League|Chelsea FC - Liverpool FC|05/12 15:30|Over 2.5|70|GG (58%)
 Premier League|Manchester United FC - Coventry City FC|05/12 18:00|Over 2.5|87|GG (74%)
 Premier League|Leeds United FC - Ipswich Town FC|05/12 18:00|Over 2.5|60|No GG (50%)
@@ -9,8 +8,8 @@ Premier League|Aston Villa FC - Crystal Palace FC|05/12 18:00|Over 2.5|85|GG (73
 Premier League|Nottingham Forest FC - Brighton & Hove Albion FC|05/12 20:30|Under 2.5|71|No GG (66%)
 Premier League|Brentford FC - Manchester City FC|05/12 23:00|2-3 Goals|45|No GG (52%)
 Premier League|Newcastle United FC - Sunderland AFC|06/12 17:00|Under 2.5|68|No GG (67%)
-Premier League|Everton FC - Fulham FC|06/12 17:00|Under 2.5|64|No GG (57%)
-Premier League|Tottenham Hotspur FC - Arsenal FC|06/12 19:30|Under 2.5|80|No GG (75%)
+Premier League|Everton FC - Fulham FC|06/12 17:00|Under 2.5|61|No GG (54%)
+Premier League|Tottenham Hotspur FC - Arsenal FC|06/12 19:30|Under 2.5|79|No GG (71%)
 La Liga|Deportivo Alavés - RCD Espanyol de Barcelona|04/12 23:00|Under 2.5|79|No GG (71%)
 La Liga|Real Racing Club de Santander - RC Deportivo La Coruña|05/12 16:00|Over 2.5|76|GG (67%)
 La Liga|Rayo Vallecano de Madrid - Levante UD|05/12 18:15|Under 2.5|69|No GG (63%)
