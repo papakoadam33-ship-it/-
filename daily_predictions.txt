@@ -1,4 +1,4 @@
---- ΠΡΟΓΝΩΣΤΙΚΑ 10/12/2026 20:29 ---
+--- ΠΡΟΓΝΩΣΤΙΚΑ 11/12/2026 21:52 ---
 ΛΙΓΚΑ|ΑΓΩΝΑΣ|ΗΜΕΡ_ΩΡΑ|ΠΡΟΒΛΕΨΗ|ΠΟΣΟΣΤΟ|ΚΑΛΥΨΗ
 Premier League|Ipswich Town FC - Newcastle United FC|12/12 18:00|2-3 Goals|46|No GG (52%)
 Premier League|Liverpool FC - Leeds United FC|12/12 18:00|2-3 Goals|46|GG (55%)
