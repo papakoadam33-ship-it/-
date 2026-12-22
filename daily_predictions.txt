@@ -1,17 +1,15 @@
---- ΠΡΟΓΝΩΣΤΙΚΑ 21/12/2026 22:59 ---
+--- ΠΡΟΓΝΩΣΤΙΚΑ 22/12/2026 12:42 ---
 ΛΙΓΚΑ|ΑΓΩΝΑΣ|ΗΜΕΡ_ΩΡΑ|ΠΡΟΒΛΕΨΗ|ΠΟΣΟΣΤΟ|ΚΑΛΥΨΗ
-Premier League|Chelsea FC - Aston Villa FC|21/12 23:00|Over 2.5|93|GG (86%)
-Premier League|Aston Villa FC - Leeds United FC|26/12 15:30|2-3 Goals|46|GG (54%)
+Premier League|Aston Villa FC - Leeds United FC|26/12 15:30|2-3 Goals|46|GG (56%)
 Premier League|Everton FC - Sunderland AFC|26/12 18:00|2-3 Goals|45|GG (58%)
 Premier League|Fulham FC - Brighton & Hove Albion FC|26/12 18:00|Under 2.5|58|No GG (76%)
 Premier League|Tottenham Hotspur FC - AFC Bournemouth|26/12 18:00|Under 2.5|65|No GG (59%)
 Premier League|Ipswich Town FC - Brentford FC|26/12 18:00|Over 2.5|77|No GG (52%)
 Premier League|Hull City AFC - Liverpool FC|26/12 20:30|Under 2.5|58|No GG (55%)
 Premier League|Newcastle United FC - Manchester City FC|26/12 23:00|Over 2.5|62|GG (61%)
-Premier League|Coventry City FC - Chelsea FC|27/12 17:00|Over 2.5|90|GG (74%)
+Premier League|Coventry City FC - Chelsea FC|27/12 17:00|Over 2.5|86|GG (68%)
 Premier League|Manchester United FC - Nottingham Forest FC|27/12 19:30|Over 2.5|74|GG (67%)
 Premier League|Crystal Palace FC - Arsenal FC|27/12 22:00|Over 2.5|89|GG (80%)
-La Liga|Athletic Club - Real Betis Balompié|21/12 23:00|Over 2.5|76|GG (73%)
 Championship|Bolton Wanderers FC - Burnley FC|26/12 15:30|Over 2.5|80|GG (72%)
 Championship|Sheffield United FC - Middlesbrough FC|26/12 15:30|2-3 Goals|47|No GG (52%)
 Championship|Portsmouth FC - Watford FC|26/12 18:00|Under 2.5|70|No GG (65%)
