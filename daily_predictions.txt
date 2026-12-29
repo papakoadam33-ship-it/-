@@ -1,4 +1,4 @@
---- ΠΡΟΓΝΩΣΤΙΚΑ 29/12/2026 00:16 ---
+--- ΠΡΟΓΝΩΣΤΙΚΑ 29/12/2026 13:16 ---
 ΛΙΓΚΑ|ΑΓΩΝΑΣ|ΗΜΕΡ_ΩΡΑ|ΠΡΟΒΛΕΨΗ|ΠΟΣΟΣΤΟ|ΚΑΛΥΨΗ
 Premier League|Hull City AFC - Leeds United FC|29/12 22:30|Under 2.5|74|No GG (67%)
 Premier League|Tottenham Hotspur FC - Brighton & Hove Albion FC|29/12 22:30|Under 2.5|67|No GG (83%)
