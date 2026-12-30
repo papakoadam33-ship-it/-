@@ -1,4 +1,4 @@
---- ΠΡΟΓΝΩΣΤΙΚΑ 30/12/2026 13:07 ---
+--- ΠΡΟΓΝΩΣΤΙΚΑ 30/12/2026 21:11 ---
 ΛΙΓΚΑ|ΑΓΩΝΑΣ|ΗΜΕΡ_ΩΡΑ|ΠΡΟΒΛΕΨΗ|ΠΟΣΟΣΤΟ|ΚΑΛΥΨΗ
 Premier League|Fulham FC - Arsenal FC|30/12 22:30|Over 2.5|72|No GG (57%)
 Premier League|Coventry City FC - Brentford FC|30/12 22:30|Over 2.5|61|GG (53%)
