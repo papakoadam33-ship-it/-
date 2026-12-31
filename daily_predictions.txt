@@ -1,4 +1,4 @@
---- ΠΡΟΓΝΩΣΤΙΚΑ 31/12/2026 12:59 ---
+--- ΠΡΟΓΝΩΣΤΙΚΑ 31/12/2026 21:19 ---
 ΛΙΓΚΑ|ΑΓΩΝΑΣ|ΗΜΕΡ_ΩΡΑ|ΠΡΟΒΛΕΨΗ|ΠΟΣΟΣΤΟ|ΚΑΛΥΨΗ
 Premier League|Leeds United FC - Everton FC|01/01 23:00|2-3 Goals|46|No GG (68%)
 Premier League|Brighton & Hove Albion FC - Manchester United FC|02/01 15:30|Over 2.5|58|No GG (55%)
