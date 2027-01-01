@@ -1,4 +1,4 @@
---- ΠΡΟΓΝΩΣΤΙΚΑ 31/12/2026 21:19 ---
+--- ΠΡΟΓΝΩΣΤΙΚΑ 01/01/2027 13:29 ---
 ΛΙΓΚΑ|ΑΓΩΝΑΣ|ΗΜΕΡ_ΩΡΑ|ΠΡΟΒΛΕΨΗ|ΠΟΣΟΣΤΟ|ΚΑΛΥΨΗ
 Premier League|Leeds United FC - Everton FC|01/01 23:00|2-3 Goals|46|No GG (68%)
 Premier League|Brighton & Hove Albion FC - Manchester United FC|02/01 15:30|Over 2.5|58|No GG (55%)
@@ -19,6 +19,7 @@ Premier League|Fulham FC - Tottenham Hotspur FC|06/01 22:30|Under 2.5|63|No GG (
 Premier League|Crystal Palace FC - Chelsea FC|06/01 22:30|Over 2.5|89|GG (76%)
 Premier League|Ipswich Town FC - Coventry City FC|06/01 22:30|2-3 Goals|46|GG (50%)
 Premier League|Leeds United FC - Manchester City FC|06/01 23:15|2-3 Goals|46|No GG (53%)
+Premier League|Manchester United FC - Newcastle United FC|07/01 23:00|Over 2.5|73|GG (72%)
 La Liga|Rayo Vallecano de Madrid - Club Atlético de Madrid|02/01 16:00|Over 2.5|91|GG (83%)
 La Liga|Levante UD - Valencia CF|02/01 18:15|2-3 Goals|45|GG (55%)
 La Liga|Real Sociedad de Fútbol - CA Osasuna|02/01 20:30|Over 2.5|70|GG (69%)
@@ -47,6 +48,8 @@ Serie A|Frosinone Calcio - Bologna FC 1909|06/01 17:00|Over 2.5|83|GG (77%)
 Serie A|US Lecce - Parma Calcio 1913|06/01 17:00|Under 2.5|58|No GG (52%)
 Serie A|Atalanta BC - Como 1907|06/01 20:00|Over 2.5|72|GG (69%)
 Serie A|SS Lazio - FC Internazionale Milano|06/01 22:45|Over 2.5|98|GG (95%)
+Serie A|US Sassuolo Calcio - Udinese Calcio|07/01 20:30|2-3 Goals|45|GG (57%)
+Serie A|SSC Napoli - Cagliari Calcio|07/01 22:45|Under 2.5|86|No GG (86%)
 Ligue 1|Stade Brestois 29 - Olympique de Marseille|02/01 19:00|2-3 Goals|46|GG (55%)
 Ligue 1|ES Troyes AC - Stade Rennais FC 1901|02/01 23:00|Over 2.5|86|GG (80%)
 Ligue 1|Toulouse FC - Angers SCO|02/01 23:00|Over 2.5|73|GG (56%)
